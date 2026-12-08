@@ -39,6 +39,7 @@ STYLE_TAGS = {"b": "bold", "strong": "bold", "i": "italic", "em": "italic",
               "u": "underline"}
 
 
+
 # ----------------------------------------------------------------- parsing
 class Block:
     def __init__(self, kind):
@@ -413,6 +414,7 @@ class App:
 
 
 if __name__ == "__main__":
+
     root = tk.Tk()
     App(root)
     root.mainloop()

@@ -1,9 +1,8 @@
 # TP6 IHM – Mini-moteur de fission multimodale
 
 Moteur de fission multimodale (UPSSITECH, SRI 5A, IHM, [TP6](https://github.com/truillet/upssitech/blob/master/SRI/5A/IHM/TP/lab6_multimodalite.md)).
-Il présente un document HTML sur trois médias, qui communiquent tous par le bus **Ivy** :
 
-| Média | Réalisation |
+| Modalité | Réalisation |
 |---|---|
 | Écran | fenêtre tkinter, mise en forme selon les attributs (titre, gras, italique, souligné) |
 | Voix | agent `ppilot5` (SSML, prosodie variable) |
